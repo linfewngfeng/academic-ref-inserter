@@ -34,3 +34,6 @@ paper_rewriting_output/
 formula_demo_*.docx
 com_test.docx
 mt_test.docx
+
+# Zotero MCP config (contains API keys - DO NOT COMMIT)
+.zotero-mcp.json
